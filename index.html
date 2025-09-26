@@ -290,7 +290,7 @@
             const yAxis = height / 2;
             const yA = yAxis - 80;
             const yB = yAxis - 40;
-            const yResult = yAxis + 60;
+            const yResult = yAxis; // SỬA: Biểu diễn kết quả ngay trên trục số
 
             const endpoints = [...new Set([state.a.start, state.a.end, state.b.start, state.b.end].filter(isFinite))];
             
